@@ -1,0 +1,33 @@
+# Build files
+target/
+bin/
+*.class
+*.jar
+*.war
+
+# IDE settings
+.idea/
+.vscode/
+.project
+.settings/
+.classpath
+.metadata
+
+# Logs and temp
+*.log
+logs/
+tmp/
+
+# Env & config
+.env
+application*.properties
+*.yml
+
+# Docker/K8s artifacts
+*.tar
+.kube/
+.kubernetes/
+
+# OS
+.DS_Store
+Thumbs.db
